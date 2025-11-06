@@ -14,11 +14,6 @@ A simple **command-line task manager** to:
 Perfect for daily use or learning Python basics.
 
 
-## Screenshot
-![App Running](https://via.placeholder.com/600x400.png?text=Smart+To-Do+List+App+Screenshot)  
-*(Replace with real screenshot later — run code & paste image)*
-
-
 ## How to Run
 1. Download `todo.py`  
 2. Open terminal/command prompt  
